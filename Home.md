@@ -1,1 +1,1 @@
-Welcome to the seattle-javascript-401d30 wiki!
+Welcome to my Code Fellows 401 Advanced JavaScript wiki.
