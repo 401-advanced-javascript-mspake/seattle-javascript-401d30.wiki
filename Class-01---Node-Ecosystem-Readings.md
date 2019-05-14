@@ -21,7 +21,7 @@ Destructuring can be used on objects and arrays. You can access object propertie
 Generators us function* and yield together to create custom iterators.  For..of, usable on iterables. Map stores 2 element arrays that are key/value pairs, as such they can use things other than strings as keys.   
 * **Promises; Rest parameters; Sets**  
 Promises aid in the ability to have asynchronous programming. Not quite sure how to articulate rest parameters, but they're really cool. Sets contain all the same data type and no repetition.    
-* ** Spread operator; Template Literals**  
+* **Spread operator; Template Literals**  
 Spread operator(...) is a part of how rest parameters work. Template literals allow you to easily insert values into a string using the `string ${instertedValue}` syntax.  
   
 ### TDD  
