@@ -10,18 +10,18 @@ File server - treats files as HTTP resources.
   
 ### E6   
   
-* Arrow functions and let keyword; Block scopes  
+* **Arrow functions and let keyword; Block scopes  **
 Use different forms of variable declaration (var vs let or const) for different scope levels.  
-* Classes and inheritance; Default parameters  
+* **Classes and inheritance; Default parameters**  
 There are new keywords: class, constructor, extends, super, get. 
 You can set a default value when you declare a parameter.  
-* Destructured assignment  
+* **Destructured assignment ** 
 Destructuring can be used on objects and arrays. You can access object properties and assign them a new name at the same time (originalKey:newName)  
-* Generators; Iterators; Maps  
+* **Generators; Iterators; Maps ** 
 Generators us function* and yield together to create custom iterators.  For..of, usable on iterables. Map stores 2 element arrays that are key/value pairs, as such they can use things other than strings as keys.   
-* Promises; Rest parameters; Sets 
+* **Promises; Rest parameters; Sets **
 Promises aid in the ability to have asynchronous programming. Not quite sure how to articulate rest parameters, but they're really cool. Sets contain all the same data type and no repetition.    
-* Spread operator; Template Literals  
+*** Spread operator; Template Literals ** 
 Spread operator(...) is a part of how rest parameters work. Template literals allow you to easily insert values into a string using the `string ${instertedValue}` syntax.  
   
 ### TDD  
