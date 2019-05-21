@@ -7,6 +7,7 @@ Request/response cycle (WRRC)
 * PUT  
 * POST 
 * DELETE  
+  
 **Less common request verbs**
 * OPTIONS  
 * PARTIAL  
