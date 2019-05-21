@@ -9,3 +9,4 @@ Can define more than one instance of express.Router() within an app.
 `next()` - passes request (and response?) on to the next function.  
 **.route()**  
 `app.route('/Iamaroute').get(//get functionality here).post(//post functionality here)`  
+**Error Handling** - function signature _requires_ four parameters: (err, req, res, next) or else it will not be recognized as an error handling function.  
