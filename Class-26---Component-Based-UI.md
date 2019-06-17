@@ -10,8 +10,8 @@ React uses a "root" div
 JavaScript Syntax Extension - produces React "elements"  
 Not required to use React, but useful.  
 Is a JS expression - become JS function calls and evaluate to JS objects.  
-> Warning:
-> Since JSX is closer to JavaScript than to HTML, React DOM uses camelCase property naming convention instead of HTML attribute names.
-> For example, class becomes className in JSX, and tabindex becomes tabIndex.
+> Warning:  
+> Since JSX is closer to JavaScript than to HTML, React DOM uses camelCase property naming convention instead of HTML attribute names.  
+> For example, class becomes className in JSX, and tabindex becomes tabIndex.   
 > https://reactjs.org/docs/introducing-jsx.html
 
