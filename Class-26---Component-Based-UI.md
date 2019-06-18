@@ -1,10 +1,10 @@
 ### React  
 Separates concerns, not technologies.  
 Elements and components.  
+React uses a "root" div to render into.  
 **Elements**  
 * The smallest building block  
 * Plain objects (React DOM takes care of rendering them)  
-React uses a "root" div 
 
 ### JSX  
 JavaScript Syntax Extension - produces React "elements"  
